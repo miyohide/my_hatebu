@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem 'rails', '~> 8.1.2'
+gem 'rails', '~> 8.1.3'
 # Security patches for HTML sanitization
 gem 'loofah', '>= 2.25.2'
 gem 'rails-html-sanitizer', '>= 1.7.1'
