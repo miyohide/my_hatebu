@@ -54,7 +54,7 @@ group :development, :test do
   gem 'dotenv-rails'
 
   # HTTP request stubbing for tests
-  gem 'webmock', '~> 3.19'
+  gem 'webmock', '~> 3.26'
 
   # Mocking and stubbing
   gem 'mocha', '~> 3.1'
